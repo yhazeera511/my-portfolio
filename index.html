@@ -3,511 +3,652 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Y Hazeera Begum | Portfolio</title>
-
+    <title>Y Hazeera Begum | AI & Data Science Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- ================= FLOATING BACKGROUND ================= -->
+<div class="cursor-glow"></div>
 
-    <div class="background">
-        <span class="orb orb1"></span>
-        <span class="orb orb2"></span>
-        <span class="orb orb3"></span>
-        <span class="orb orb4"></span>
-        <span class="orb orb5"></span>
-    </div>
+<!-- BACKGROUND -->
+<div class="bg">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <a href="#home" class="logo">
+        <span>Y</span> Hazeera Begum
+    </a>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#internships">Internships</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="resume.jpg" target="_blank">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
 
-    <!-- ================= NAVBAR ================= -->
+<!-- HERO -->
+<section id="home" class="hero">
 
-    <header class="navbar">
+    <div class="hero-content">
 
-        <div class="logo">
-            YH<span>.</span>
+        <div class="badge">
+            ✦ AI & DATA SCIENCE
         </div>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#certificates">Certificates</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-    </header>
-
-
-    <!-- ================= HERO ================= -->
-
-    <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <div class="hello">
-                HELLO, I'M
-            </div>
-
-            <h1>
-                Y HAZEERA<br>
-                <span>BEGUM</span>
-            </h1>
-
-            <h2>
-                AI & Data Science Student
-            </h2>
-
-            <p>
-                Passionate about Artificial Intelligence,
-                Data Science, Machine Learning and creative
-                web development.
-            </p>
-
-            <div class="hero-buttons">
-
-                <a href="#projects" class="main-btn">
-                    Explore My Work
-                </a>
-
-                <a href="#contact" class="outline-btn">
-                    Contact Me
-                </a>
-
-            </div>
-
-        </div>
-
-
-        <!-- 3D AI ORB -->
-
-        <div class="ai-orb">
-
-            <div class="ring ring1"></div>
-            <div class="ring ring2"></div>
-            <div class="ring ring3"></div>
-
-            <div class="orb-core">
-                AI
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= ABOUT ================= -->
-
-    <section class="section" id="about">
-
-        <div class="section-heading">
-            <span>01</span>
-            <h2>About Me</h2>
-        </div>
-
-        <div class="about-card">
-
-            <div class="about-icon">
-                AI
-            </div>
-
-            <div class="about-content">
-
-                <h3>
-                    Turning Ideas Into Intelligent Solutions
-                </h3>
-
-                <p>
-                    I am a B.Tech Artificial Intelligence and
-                    Data Science student with a strong interest
-                    in Artificial Intelligence, Machine Learning,
-                    Data Analysis and modern UI/UX design.
-                </p>
-
-                <p>
-                    I enjoy creating practical projects that
-                    combine technology, creativity and
-                    problem solving.
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= SKILLS ================= -->
-
-    <section class="section" id="skills">
-
-        <div class="section-heading">
-            <span>02</span>
-            <h2>My Skills</h2>
-        </div>
-
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-                <div class="skill-number">01</div>
-                <h3>Python</h3>
-                <p>Programming & Data Science</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">02</div>
-                <h3>Machine Learning</h3>
-                <p>Prediction & AI Models</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">03</div>
-                <h3>Data Science</h3>
-                <p>Analysis & Visualization</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">04</div>
-                <h3>HTML & CSS</h3>
-                <p>Modern Web Development</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">05</div>
-                <h3>JavaScript</h3>
-                <p>Interactive Websites</p>
-            </div>
-
-            <div class="skill-card">
-                <div class="skill-number">06</div>
-                <h3>Streamlit</h3>
-                <p>AI Application Development</p>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECTS ================= -->
-
-    <section class="section" id="projects">
-
-        <div class="section-heading">
-            <span>03</span>
-            <h2>My Projects</h2>
-        </div>
-
-
-        <div class="projects-grid">
-
-
-            <!-- PROJECT 1 -->
-
-            <div class="project-card">
-
-                <div class="project-top">
-                    <span class="project-icon">01</span>
-                    <span class="project-type">AI / ML</span>
-                </div>
-
-                <h3>GlobalCare AI</h3>
-
-                <p>
-                    AI powered healthcare assistant designed
-                    for symptom analysis and intelligent
-                    disease prediction.
-                </p>
-
-                <div class="tech">
-                    Python • Machine Learning • Streamlit
-                </div>
-
-                <button
-                    onclick="showProject(
-                    'GlobalCare AI',
-                    'AI powered healthcare assistant for symptom analysis and disease prediction.',
-                    'Python • Machine Learning • Streamlit'
-                    )">
-                    View Details →
-                </button>
-
-            </div>
-
-
-            <!-- PROJECT 2 -->
-
-            <div class="project-card">
-
-                <div class="project-top">
-                    <span class="project-icon">02</span>
-                    <span class="project-type">AI / DS</span>
-                </div>
-
-                <h3>PORTGUARD AI</h3>
-
-                <p>
-                    AI based port management and logistics
-                    solution designed to improve intelligent
-                    decision making.
-                </p>
-
-                <div class="tech">
-                    Python • AI • Data Science • Streamlit
-                </div>
-
-                <button
-                    onclick="showProject(
-                    'PORTGUARD AI',
-                    'AI based port management and logistics project.',
-                    'Python • AI • Data Science • Streamlit'
-                    )">
-                    View Details →
-                </button>
-
-            </div>
-
-
-            <!-- PROJECT 3 -->
-
-            <div class="project-card">
-
-                <div class="project-top">
-                    <span class="project-icon">03</span>
-                    <span class="project-type">WEB / UI UX</span>
-                </div>
-
-                <h3>The Grand Haven</h3>
-
-                <p>
-                    Modern luxury hotel website with responsive
-                    layout and interactive UI/UX design.
-                </p>
-
-                <div class="tech">
-                    HTML • CSS • JavaScript • UI/UX
-                </div>
-
-                <button
-                    onclick="showProject(
-                    'The Grand Haven',
-                    'Modern luxury hotel website with responsive layout and interactive UI/UX design.',
-                    'HTML • CSS • JavaScript • UI/UX'
-                    )">
-                    View Details →
-                </button>
-
-                <a
-                    href="The Grand Haven/index.html"
-                    target="_blank"
-                    class="project-link">
-                    Open Project →
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CERTIFICATES ================= -->
-
-    <section class="section" id="certificates">
-
-        <div class="section-heading">
-            <span>04</span>
-            <h2>Certificates</h2>
-        </div>
-
-
-        <div class="certificate-grid">
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate1.jpg"
-                    alt="Certificate 1"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 01
-                </div>
-            </div>
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate2.jpg"
-                    alt="Certificate 2"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 02
-                </div>
-            </div>
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate3.jpg"
-                    alt="Certificate 3"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 03
-                </div>
-            </div>
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate4.jpg"
-                    alt="Certificate 4"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 04
-                </div>
-            </div>
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate5.jpg"
-                    alt="Certificate 5"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 05
-                </div>
-            </div>
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate6.jpg"
-                    alt="Certificate 6"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 06
-                </div>
-            </div>
-
-            <div class="certificate-card">
-                <img
-                    src="certificates/certificate7.jpg"
-                    alt="Certificate 7"
-                    onclick="openCertificate(this.src)">
-                <div class="certificate-label">
-                    Certificate 07
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= CONTACT ================= -->
-
-    <section class="section contact-section" id="contact">
-
-        <div class="section-heading">
-            <span>05</span>
-            <h2>Let's Connect</h2>
-        </div>
-
-        <div class="contact-card">
-
-            <div class="contact-circle">
-                YH
-            </div>
-
-            <h3>
-                Have an idea or opportunity?
-            </h3>
-
-            <p>
-                Feel free to connect with me.
-            </p>
-
-            <div class="contact-links">
-
-                <a href="mailto:yhazeera511@gmail.com">
-                    📧 Email
-                </a>
-
-                <a
-                    href="https://www.linkedin.com/in/hazeera-begum-y-aab1b9421"
-                    target="_blank">
-                    💼 LinkedIn
-                </a>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- ================= PROJECT MODAL ================= -->
-
-    <div class="modal" id="projectModal">
-
-        <div class="modal-box">
-
-            <button class="modal-close" onclick="closeProject()">
-                ×
-            </button>
-
-            <div class="modal-number">
-                PROJECT
-            </div>
-
-            <h2 id="modalTitle"></h2>
-
-            <p id="modalDescription"></p>
-
-            <div class="modal-tech" id="modalTech"></div>
-
-        </div>
-
-    </div>
-
-
-    <!-- ================= CERTIFICATE VIEWER ================= -->
-
-    <div
-        class="certificate-viewer"
-        id="certificateViewer"
-        onclick="closeCertificate()">
-
-        <button class="viewer-close">
-            ×
-        </button>
-
-        <img
-            id="certificateImage"
-            src=""
-            alt="Certificate">
-
-    </div>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer>
-
-        <div class="footer-logo">
-            Y HAZEERA BEGUM
-        </div>
-
-        <p>
-            AI & Data Science Student
+        <p class="hello">HELLO, I'M</p>
+
+        <h1>
+            Y Hazeera
+            <span>Begum</span>
+        </h1>
+
+        <h2>
+            B.Tech AI & Data Science Student
+        </h2>
+
+        <p class="hero-description">
+            I build intelligent applications using Artificial Intelligence,
+            Machine Learning, Data Science and modern Web Technologies.
         </p>
 
-        <span>
-            © 2026 All Rights Reserved
-        </span>
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">
+                Explore Projects <span>↗</span>
+            </a>
 
-    </footer>
+            <a href="#contact" class="outline-btn">
+                Let's Connect
+            </a>
+
+            <a href="resume.jpg" target="_blank" class="resume-btn">
+                View Resume <span>↗</span>
+            </a>
+        </div>
+
+        <div class="quick-info">
+            <div>
+                <strong>AI</strong>
+                <small>Artificial Intelligence</small>
+            </div>
+
+            <div>
+                <strong>DS</strong>
+                <small>Data Science</small>
+            </div>
+
+            
+        </div>
+
+    </div>
 
 
-    <script src="script.js"></script>
+    <!-- MOVING AI BALL -->
+    <div class="ai-scene">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+
+        <div class="particle p1">✦</div>
+        <div class="particle p2">+</div>
+        <div class="particle p3">✧</div>
+        <div class="particle p4">•</div>
+
+        <div class="ai-ball">
+
+            <div class="ball-shine"></div>
+
+            <div class="ball-core">
+                <span>AI</span>
+            </div>
+
+            <div class="ball-line line-one"></div>
+            <div class="ball-line line-two"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+    <div class="section-title">
+        <span>01</span>
+        <div>
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+    </div>
+
+    <div class="about-grid">
+
+        <div class="about-card main-card">
+            <div class="card-icon">👩‍💻</div>
+
+            <h3>Who I Am</h3>
+
+            <p>
+                I am Y Hazeera Begum, a B.Tech Artificial Intelligence
+                and Data Science student at DMI Engineering College.
+            </p>
+
+            <p>
+                I am passionate about solving real-world problems using
+                AI, Machine Learning and Data Science while creating
+                beautiful and user-friendly digital experiences.
+            </p>
+        </div>
+
+        <div class="about-card stat-card">
+            <span class="big-number">8.96</span>
+            <p>Current CGPA</p>
+        </div>
+
+        <div class="about-card stat-card">
+            <span class="big-number">04</span>
+            <p>Featured Projects</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+
+    <div class="section-title">
+        <span>02</span>
+        <div>
+            <p>WHAT I WORK WITH</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">🐍</span>
+                <span>01</span>
+            </div>
+            <h3>Python</h3>
+            <p>Programming & Data Science</p>
+            <div class="skill-line"><i style="width:90%"></i></div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">☕</span>
+                <span>02</span>
+            </div>
+            <h3>Java</h3>
+            <p>Object Oriented Programming</p>
+            <div class="skill-line"><i style="width:80%"></i></div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">📊</span>
+                <span>04</span>
+            </div>
+            <h3>Data Science</h3>
+            <p>Analysis & Visualization</p>
+            <div class="skill-line"><i style="width:85%"></i></div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">🌐</span>
+                <span>05</span>
+            </div>
+            <h3>HTML / CSS</h3>
+            <p>Responsive Web Design</p>
+            <div class="skill-line"><i style="width:90%"></i></div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">⚡</span>
+                <span>06</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>Interactive Web Applications</p>
+            <div class="skill-line"><i style="width:75%"></i></div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">🚀</span>
+                <span>07</span>
+            </div>
+            <h3>Streamlit</h3>
+            <p>AI Application Development</p>
+            <div class="skill-line"><i style="width:85%"></i></div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-top">
+                <span class="skill-icon">🎨</span>
+                <span>08</span>
+            </div>
+            <h3>UI / UX</h3>
+            <p>Creative Interface Design</p>
+            <div class="skill-line"><i style="width:80%"></i></div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- INTERNSHIPS -->
+<section id="internships" class="section">
+
+    <div class="section-title">
+        <span>03</span>
+        <div>
+            <p>LEARNING EXPERIENCE</p>
+            <h2>My <span>Internships</span></h2>
+        </div>
+    </div>
+
+    <div class="internships-grid">
+
+        <article class="internship-card">
+            <div class="internship-badge">SETHANUM • JAVA • FULL STACK</div>
+            <h3>Java Full Stack Internship</h3>
+            <p class="internship-meta">Sethanum • Hands-on training • Web Development</p>
+            <p>
+                Built practical web application skills using Java-based development,
+                frontend integration, and backend logic while learning how real software
+                projects are structured and delivered.
+            </p>
+            <ul class="internship-list">
+                <li>Frontend and backend application flow</li>
+                <li>Java development fundamentals</li>
+                <li>Full stack project learning</li>
+            </ul>
+            <a href="Java%20full%20stack%20certificate.jpg" target="_blank">View Certificate ↗</a>
+        </article>
+
+        <article class="internship-card">
+            <div class="internship-badge">WEB DEVELOPMENT • INTERNSHIP</div>
+            <h3>Web Development Internship</h3>
+            <p class="internship-meta">Hands-on learning • Responsive websites • UI/UX</p>
+            <p>
+                Gained practical experience in building web pages, styling interfaces,
+                and creating responsive layouts with modern front-end practices for real-world
+                digital experiences.
+            </p>
+            <ul class="internship-list">
+                <li>Responsive web design</li>
+                <li>HTML, CSS, and JavaScript workflows</li>
+                <li>UI/UX-focused development</li>
+            </ul>
+            <a href="web%20development%20internship.jpg" target="_blank">View Certificate ↗</a>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+
+    <div class="section-title">
+        <span>04</span>
+        <div>
+            <p>MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+
+            <div class="project-number">01</div>
+
+            <div class="project-icon">🩺</div>
+
+            <span class="project-label">AI • HEALTHCARE</span>
+
+            <h3>GlobalCare AI</h3>
+
+            <p>
+                AI Powered Healthcare Assistant that analyzes symptoms
+                and predicts possible diseases using Machine Learning.
+            </p>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>ML</span>
+                <span>Streamlit</span>
+            </div>
+
+            <button onclick="openProject(
+                'GlobalCare AI',
+                'AI Powered Healthcare Assistant for symptom-based disease prediction and healthcare support.',
+                'Python • Machine Learning • Streamlit'
+            )">
+            </button>
+
+        </article>
+
+
+        <article class="project-card featured">
+
+            <div class="project-number">02</div>
+
+            <div class="project-icon">⚓</div>
+
+            <span class="project-label">AI • LOGISTICS</span>
+
+            <h3>PORTGUARD AI (in progress)</h3>
+
+            <p>
+                AI based port management and logistics solution designed
+                to support smarter monitoring and decision making.
+            </p>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>AI</span>
+                <span>Data Science</span>
+            </div>
+
+            <button onclick="openProject(
+                'PORTGUARD AI',
+                'AI based port management and logistics solution for smarter monitoring and decision making.',
+                'Python • AI • Data Science • Streamlit'
+            )">
+            </button>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-number">03</div>
+
+            <div class="project-icon">🏨</div>
+
+            <span class="project-label">WEB • UI/UX</span>
+
+            <h3>The Grand Haven</h3>
+
+            <p>
+                Modern luxury hotel website featuring responsive design,
+                booking interface and interactive user experience.
+            </p>
+
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <button onclick="window.open('file:///C:/Users/yhaze/Desktop/grand-heaven-hotel/index.html', '_blank')">
+                View Project ↗
+            </button>
+
+        </article>
+
+
+        <article class="project-card">
+
+            <div class="project-number">04</div>
+
+            <div class="project-icon">📚</div>
+
+            <span class="project-label">WEB • MANAGEMENT</span>
+
+            <h3>Student Library Management</h3>
+
+            <p>
+                Library management system that helps students search books,
+                track borrowing records and manage returns efficiently.
+            </p>
+
+            <div class="project-tech">
+                <span>Java</span>
+                <span>MySQL</span>
+                <span>HTML / CSS</span>
+            </div>
+
+            <button onclick="openProject(
+                'Student Library Management',
+                'Library management system for searching books, tracking student borrowing records and managing returns efficiently.',
+                'Java • MySQL • HTML • CSS'
+            )">
+            </button>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section">
+
+    <div class="section-title">
+        <span>05</span>
+        <div>
+            <p>MY ACHIEVEMENTS</p>
+            <h2>My <span>Certificates</span></h2>
+        </div>
+    </div>
+
+    <div class="certificate-grid">
+
+        <div class="certificate-card">
+            <div class="certificate-image">
+                <img src="Java%20full%20stack%20certificate.jpg"
+                     alt="Java Full Stack Internship Certificate">
+            </div>
+
+            <div class="certificate-content">
+                <span>INTERNSHIP</span>
+                <h3>Java Full Stack Internship</h3>
+
+                <a href="Java%20full%20stack%20certificate.jpg" target="_blank" class="certificate-btn">
+                    View Certificate ↗
+                </a>
+            </div>
+        </div>
+
+
+        <div class="certificate-card">
+            <div class="certificate-image">
+                <img src="AI%20Data%20strategy%20with%20MONGO%20DB.jpg"
+                     alt="AI Powered Future Skills Certificate">
+            </div>
+
+            <div class="certificate-content">
+                <span>AI & TECHNOLOGY</span>
+                <h3>AI Data strategy with MONGO DB</h3>
+
+                <a href="AI%20Data%20strategy%20with%20MONGO%20DB.jpg" target="_blank">
+                    View Certificate ↗
+                </a>
+            </div>
+        </div>
+
+        <div class="certificate-card">
+            <div class="certificate-image">
+                <img src="web%20development%20internship.jpg"
+                     alt="Web Development Internship Certificate">
+            </div>
+
+            <div class="certificate-content">
+                <span>WEB DEVELOPMENT</span>
+                <h3>Web Development Internship</h3>
+
+                <a href="web%20development%20internship.jpg" target="_blank">
+                    View Certificate ↗
+                </a>
+            </div>
+        </div>
+
+
+        <div class="certificate-card">
+            <div class="certificate-image">
+                <img src="vector%20search%20fundamentals%20certificate.jpg"
+                     alt="Vector Search Fundamentals Certificate">
+            </div>
+
+            <div class="certificate-content">
+                <span>AI • SEARCH</span>
+                <h3>Vector Search Fundamentals</h3>
+
+                <a href="vector%20search%20fundamentals%20certificate.jpg" target="_blank">
+                    View Certificate ↗
+                </a>
+            </div>
+        </div>
+
+
+        <div class="certificate-card">
+            <div class="certificate-image">
+                <img src="MONGO%20DB%20Basics%20for%20students.jpg"
+                     alt="MongoDB Basics for Students Certificate">
+            </div>
+
+            <div class="certificate-content">
+                <span>DATABASE</span>
+                <h3>MongoDB Basics for Students</h3>
+
+                <a href="MONGO%20DB%20Basics%20for%20students.jpg" target="_blank">
+                    View Certificate ↗
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+
+    <div class="section-title">
+        <span>06</span>
+        <div>
+            <p>GET IN TOUCH</p>
+            <h2>Let's <span>Connect</span></h2>
+        </div>
+    </div>
+
+    <div class="contact-card">
+
+        <div>
+            <p class="contact-small">HAVE A PROJECT OR OPPORTUNITY?</p>
+
+            <h2>
+                Let's build something
+                <span>amazing.</span>
+            </h2>
+
+            <p class="contact-text">
+                I am open to internships, projects and learning
+                opportunities in AI, Data Science and Web Development.
+            </p>
+        </div>
+
+        <div class="contact-buttons">
+
+            <a href="resume.jpg" target="_blank" class="resume-link">
+                📄 View Resume
+            </a>
+
+            <a href="mailto:yhazeera511@gmail.com">
+                📧 Email Me
+            </a>
+
+            <a href="https://www.linkedin.com/in/hazeera-begum-y-aab1b9421"
+               target="_blank">
+                💼 LinkedIn
+            </a>
+
+            <a href="https://github.com/yhazeera511/my-portfolio"
+               target="_blank">
+                💻 GitHub
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MODAL -->
+<div class="modal" id="projectModal">
+
+    <div class="modal-box">
+
+        <button class="close-btn" onclick="closeProject()">×</button>
+
+        <div class="modal-icon">✦</div>
+
+        <p>PROJECT DETAILS</p>
+
+        <h2 id="modalTitle"></h2>
+
+        <div class="modal-line"></div>
+
+        <p id="modalDescription"></p>
+
+        <div class="modal-tech">
+            <strong>TECHNOLOGIES</strong>
+            <span id="modalTech"></span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-logo">
+        Y Hazeera
+    </div>
+
+    <p>
+        Designed & Built with ❤️ by Y Hazeera Begum
+    </p>
+
+    <p>
+        © 2026 All Rights Reserved
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

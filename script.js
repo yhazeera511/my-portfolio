@@ -1,10 +1,26 @@
-// ==========================================
-// PROJECT DETAILS
-// ==========================================
+// MOBILE MENU
 
-function showProject(title, description, technology) {
+function toggleMenu() {
+    document.getElementById("nav").classList.toggle("open");
+}
 
-    const modal = document.getElementById("projectModal");
+
+// CLOSE MOBILE MENU AFTER CLICK
+
+document.querySelectorAll("#nav a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        document.getElementById("nav").classList.remove("open");
+
+    });
+
+});
+
+
+// PROJECT MODAL
+
+function openProject(title, description, tech) {
 
     document.getElementById("modalTitle").textContent = title;
 
@@ -12,182 +28,54 @@ function showProject(title, description, technology) {
         description;
 
     document.getElementById("modalTech").textContent =
-        technology;
+        tech;
 
-    modal.style.display = "flex";
-
-    document.body.style.overflow = "hidden";
+    document
+        .getElementById("projectModal")
+        .classList.add("active");
 }
 
-
-// ==========================================
-// CLOSE PROJECT MODAL
-// ==========================================
 
 function closeProject() {
 
-    document.getElementById("projectModal").style.display = "none";
+    document
+        .getElementById("projectModal")
+        .classList.remove("active");
 
-    document.body.style.overflow = "auto";
 }
 
 
-// ==========================================
-// OPEN CERTIFICATE
-// ==========================================
+// CLOSE MODAL BY CLICKING OUTSIDE
 
-function openCertificate(imagePath) {
+document
+    .getElementById("projectModal")
+    .addEventListener("click", function(event) {
 
-    const viewer =
-        document.getElementById("certificateViewer");
+        if (event.target === this) {
+            closeProject();
+        }
 
-    const image =
-        document.getElementById("certificateImage");
-
-    image.src = imagePath;
-
-    viewer.style.display = "flex";
-
-    document.body.style.overflow = "hidden";
-}
+    });
 
 
-// ==========================================
-// CLOSE CERTIFICATE
-// ==========================================
-
-function closeCertificate() {
-
-    document.getElementById("certificateViewer").style.display = "none";
-
-    document.body.style.overflow = "auto";
-}
-
-
-// ==========================================
-// CLICK OUTSIDE PROJECT MODAL
-// ==========================================
-
-window.addEventListener("click", function(event) {
-
-    const modal =
-        document.getElementById("projectModal");
-
-    if (event.target === modal) {
-
-        closeProject();
-
-    }
-
-});
-
-
-// ==========================================
-// ESC KEY
-// ==========================================
+// ESCAPE KEY
 
 document.addEventListener("keydown", function(event) {
 
     if (event.key === "Escape") {
-
         closeProject();
-
-        closeCertificate();
-
     }
 
 });
 
 
-// ==========================================
-// NAVBAR ACTIVE LINK
-// ==========================================
+// MOUSE GLOW
 
-const sections =
-    document.querySelectorAll("section");
+const glow = document.querySelector(".cursor-glow");
 
-const navLinks =
-    document.querySelectorAll("nav a");
+document.addEventListener("mousemove", function(event) {
 
-window.addEventListener("scroll", function() {
-
-    let current = "";
-
-    sections.forEach(section => {
-
-        const sectionTop =
-            section.offsetTop - 150;
-
-        if (window.scrollY >= sectionTop) {
-
-            current = section.getAttribute("id");
-
-        }
-
-    });
-
-    navLinks.forEach(link => {
-
-        link.classList.remove("active");
-
-        if (
-            link.getAttribute("href") === "#" + current
-        ) {
-
-            link.classList.add("active");
-
-        }
-
-    });
-
-});
-
-
-// ==========================================
-// CARD MOUSE EFFECT
-// ==========================================
-
-const cards =
-    document.querySelectorAll(
-        ".skill-card, .project-card, .certificate-card"
-    );
-
-cards.forEach(card => {
-
-    card.addEventListener("mousemove", function(event) {
-
-        const rect = card.getBoundingClientRect();
-
-        const x =
-            event.clientX - rect.left;
-
-        const y =
-            event.clientY - rect.top;
-
-        const centerX =
-            rect.width / 2;
-
-        const centerY =
-            rect.height / 2;
-
-        const rotateX =
-            (y - centerY) / 25;
-
-        const rotateY =
-            (centerX - x) / 25;
-
-        card.style.transform =
-            `perspective(700px)
-             rotateX(${rotateX}deg)
-             rotateY(${rotateY}deg)
-             translateY(-8px)`;
-
-    });
-
-    card.addEventListener("mouseleave", function() {
-
-        card.style.transform = "";
-
-    });
+    glow.style.left = event.clientX + "px";
+    glow.style.top = event.clientY + "px";
 
 });
